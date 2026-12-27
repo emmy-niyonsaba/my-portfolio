@@ -3,7 +3,7 @@ export const experiences = [
   {
     role: "Software Developer Coach",
     company: "TheGym Rwanda",
-    period: "November-2025 — Present",
+    period: "November-2026 — Present",
     description:
       "Coaching software development  and core skills in theGym phase 1 training",
   },
