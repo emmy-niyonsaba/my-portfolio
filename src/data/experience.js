@@ -1,6 +1,12 @@
 // Newest first. Add a new role by adding one object to the top of this array.
 export const experiences = [
   {
+    role: "Software Developer Coach",
+    company: "TheGym Rwanda",
+    period: "November-2025 — Present",
+    description: "Coaching software theGym phase 1 trainees",
+  },
+  {
     role: "Software Developer",
     company: "Independent / Contract Work",
     period: "2023 — Present",

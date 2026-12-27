@@ -1,5 +1,3 @@
-// Replace these with real client/colleague quotes as you collect them.
-// To add one, copy an object below and fill in the four fields.
 export const testimonials = [
   {
     quote:
