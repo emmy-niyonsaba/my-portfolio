@@ -5,7 +5,7 @@ export const experiences = [
     company: "TheGym Rwanda",
     period: "November-2025 — Present",
     description:
-      "Coaching software development  and core skills  phase 1 trainees",
+      "Coaching software development  and core skills in theGym phase 1 training",
   },
   {
     role: "Software Developer",
