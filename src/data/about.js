@@ -10,7 +10,6 @@ export const aboutText = {
     "Build systems that are scale-ready, fully testable, and straightforward to maintain.",
 };
 
-// Add or remove stat cards freely — the grid re-flows automatically.
 export const stats = [
   { label: "Years Experience", value: "03+" },
   { label: "Projects Completed", value: "15+" },

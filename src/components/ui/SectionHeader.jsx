@@ -1,9 +1,5 @@
 import React from "react";
 
-/**
- * Consistent heading block used at the top of every section.
- * Usage: <SectionHeader eyebrow="About Me" title="Engineering driven by" highlight="precision." />
- */
 const SectionHeader = ({ eyebrow, title, highlight }) => (
   <div className="mb-12">
     <p className="text-accent font-bold uppercase tracking-widest text-sm mb-2">
